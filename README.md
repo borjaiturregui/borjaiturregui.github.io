@@ -62,5 +62,8 @@ privacidad si trata datos personales).
 
 ## Créditos
 
-Iconos: [skill-icons](https://github.com/tandpfun/skill-icons) (MIT). La licencia
-está en `assets/icons/LICENSE-skill-icons.txt`.
+Iconos: [skill-icons](https://github.com/tandpfun/skill-icons) (MIT; licencia en
+`assets/icons/LICENSE-skill-icons.txt`). Los logotipos de WooCommerce, Elementor,
+GitHub Actions, pytest, Wireshark y MCP salen de [Simple Icons](https://simpleicons.org)
+(CC0) sobre un fondo propio; los de SQL, Whisper, Nmap y GNS3 son dibujos propios.
+Los logotipos son marcas de sus titulares y se usan solo para identificar la tecnología.

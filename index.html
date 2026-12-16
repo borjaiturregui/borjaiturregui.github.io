@@ -86,17 +86,30 @@
 <!-- HERO -->
 <header class="hero-wrap">
   <div class="hero">
-    <div class="hero-tag fade-in">Web · Sistemas</div>
-    <h1 class="fade-in delay-1">
-      Borja
-      <span class="line-red">Iturregui</span>
-    </h1>
-    <p class="hero-desc fade-in delay-2">
-      Desarrollo web y sistemas: despliego, automatizo y cuido los detalles de seguridad.
-    </p>
-    <div class="hero-cta fade-in delay-3">
-      <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
-      <a class="btn btn-ghost" href="#contacto">Contacto</a>
+    <div class="hero-main">
+      <div class="hero-tag fade-in">Web · Sistemas</div>
+      <h1 class="fade-in delay-1">
+        Borja
+        <span class="line-red">Iturregui</span>
+      </h1>
+      <p class="hero-desc fade-in delay-2">
+        Desarrollo web y sistemas: despliego, automatizo y cuido los detalles de seguridad.
+      </p>
+      <div class="hero-cta fade-in delay-3">
+        <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+        <a class="btn btn-ghost" href="#contacto">Contacto</a>
+      </div>
+    </div>
+    <div class="term fade-in delay-3" role="group" aria-label="Resumen en formato terminal">
+      <div class="term-bar" aria-hidden="true"><span></span><span></span><span></span><b>borja@web:~</b></div>
+      <pre class="term-body"><span class="t-p">$</span> borja --resumen
+<span class="t-k">stack    </span> Python · PHP · JavaScript · Kotlin
+<span class="t-k">web      </span> WordPress · WooCommerce · Elementor
+<span class="t-k">sistemas </span> Docker · Nginx · Bash · Git
+<span class="t-k">en línea </span> <a href="https://phoenixsquadcyclingclub.com/" target="_blank" rel="noreferrer">phoenixsquadcyclingclub.com</a>
+<span class="t-k">         </span> <a href="https://facilitame.es/" target="_blank" rel="noreferrer">facilitame.es</a>
+<span class="t-k">pruebas  </span> 99 en el organizador (pytest)
+<span class="t-p">$</span> <span class="t-cur" aria-hidden="true"></span></pre>
     </div>
   </div>
 </header>
@@ -111,10 +124,15 @@
   <div class="yo-texto reveal reveal-delay-1">
     <p>
       Soy Borja Iturregui, de Bizkaia. Trabajo entre el desarrollo web y los sistemas: pongo en marcha
-      sitios y herramientas que funcionan, se pueden mantener y no dependen de terceros sin necesidad.
-      En mis prácticas fui el técnico informático de una tienda en línea de un club ciclista: la desplegué
-      y automaticé el inventario con un sistema propio en Python. Me importa que lo que construyo se pueda
-      comprobar y deshacer: pruebas automáticas, cambios reversibles y las mínimas dependencias posibles.
+      sitios y herramientas que funcionan y se pueden mantener. En mis prácticas fui el técnico informático
+      de una tienda en línea de un club ciclista: la desplegué y automaticé el inventario con un sistema
+      propio en Python.
+    </p>
+    <p>
+      Lo que construyo se puede comprobar y deshacer. Mi
+      <a href="#organizador">organizador de archivos</a> nunca borra: mueve a una cuarentena reversible,
+      revalida con SHA-256 antes de cada movimiento y guarda un registro para restaurar. Tiene
+      99 pruebas automáticas y el código es abierto.
     </p>
   </div>
 </section>
@@ -137,8 +155,8 @@
         <li class="area-tag skill"><img src="assets/icons/JavaScript.svg" alt="" width="20" height="20">JavaScript</li>
         <li class="area-tag skill"><img src="assets/icons/PHP-Dark.svg" alt="" width="20" height="20">PHP</li>
         <li class="area-tag skill"><img src="assets/icons/Wordpress.svg" alt="" width="20" height="20">WordPress</li>
-        <li class="area-tag skill">WooCommerce</li>
-        <li class="area-tag skill">Elementor</li>
+        <li class="area-tag skill"><img src="assets/icons/WooCommerce.svg" alt="" width="20" height="20">WooCommerce</li>
+        <li class="area-tag skill"><img src="assets/icons/Elementor.svg" alt="" width="20" height="20">Elementor</li>
         <li class="area-tag skill"><img src="assets/icons/FastAPI.svg" alt="" width="20" height="20">FastAPI</li>
       </ul>
     </div>
@@ -150,14 +168,14 @@
         <li class="area-tag skill"><img src="assets/icons/Python-Dark.svg" alt="" width="20" height="20">Python</li>
         <li class="area-tag skill"><img src="assets/icons/Bash-Dark.svg" alt="" width="20" height="20">Bash</li>
         <li class="area-tag skill"><img src="assets/icons/Git.svg" alt="" width="20" height="20">Git</li>
-        <li class="area-tag skill">GitHub Actions</li>
-        <li class="area-tag skill">pytest</li>
+        <li class="area-tag skill"><img src="assets/icons/GitHubActions.svg" alt="" width="20" height="20">GitHub Actions</li>
+        <li class="area-tag skill"><img src="assets/icons/pytest.svg" alt="" width="20" height="20">pytest</li>
         <li class="area-tag skill"><img src="assets/icons/Windows-Dark.svg" alt="" width="20" height="20">Windows</li>
         <li class="area-tag skill"><img src="assets/icons/Docker.svg" alt="" width="20" height="20">Docker</li>
         <li class="area-tag skill"><img src="assets/icons/Nginx.svg" alt="" width="20" height="20">Nginx</li>
-        <li class="area-tag skill">SQL</li>
-        <li class="area-tag skill">MCP</li>
-        <li class="area-tag skill">Whisper</li>
+        <li class="area-tag skill"><img src="assets/icons/SQL.svg" alt="" width="20" height="20">SQL</li>
+        <li class="area-tag skill"><img src="assets/icons/MCP.svg" alt="" width="20" height="20">MCP</li>
+        <li class="area-tag skill"><img src="assets/icons/Whisper.svg" alt="" width="20" height="20">Whisper</li>
       </ul>
     </div>
 
@@ -176,9 +194,9 @@
     <div class="area-card reveal reveal-delay-4">
       <h3 class="area-name">Fundamentos de redes</h3>
       <ul class="area-tags skill-tags">
-        <li class="area-tag skill">Wireshark</li>
-        <li class="area-tag skill">Nmap</li>
-        <li class="area-tag skill">GNS3</li>
+        <li class="area-tag skill"><img src="assets/icons/Wireshark.svg" alt="" width="20" height="20">Wireshark</li>
+        <li class="area-tag skill"><img src="assets/icons/Nmap.svg" alt="" width="20" height="20">Nmap</li>
+        <li class="area-tag skill"><img src="assets/icons/GNS3.svg" alt="" width="20" height="20">GNS3</li>
       </ul>
     </div>
 
@@ -196,44 +214,50 @@
     <div class="block-label reveal">Experiencia práctica</div>
     <div class="project-grid">
       <a class="project-card client featured reveal reveal-delay-1" href="https://phoenixsquadcyclingclub.com/" target="_blank" rel="noreferrer">
-        <span class="proj-status status-live">En línea</span>
-        <div class="proj-tag">Tienda en línea · Bilbao · 2026 · prácticas</div>
-        <h3 class="proj-name"><span aria-hidden="true">🚴</span> Phoenix Squad Cycling Club</h3>
-        <div class="proj-desc">
-          Fui el técnico informático de las prácticas y me encargué de toda la parte técnica:
-          despliegue de la tienda en WordPress y WooCommerce, pasarela de pago, cupones y formulario
-          de preventa. Diseñé y programé yo un sistema propio de etiquetado EAN en Python para el
-          catálogo y el inventario. La tienda física trabaja con TPV de Servibikes.
+        <div class="proj-text">
+          <span class="proj-status status-live">En línea</span>
+          <div class="proj-tag">Tienda en línea · Bilbao · 2026 · prácticas</div>
+          <h3 class="proj-name"><span aria-hidden="true">🚴</span> Phoenix Squad Cycling Club</h3>
+          <div class="proj-desc">
+            Fui el técnico informático de las prácticas y me encargué de toda la parte técnica:
+            despliegue de la tienda en WordPress y WooCommerce, pasarela de pago, cupones y formulario
+            de preventa. Diseñé y programé yo un sistema propio de etiquetado EAN en Python para el
+            catálogo y el inventario. La tienda física trabaja con TPV de Servibikes.
+          </div>
+          <div class="proj-result">Tienda en producción con preventa</div>
+          <div class="proj-stack">
+            <span class="stack-chip neutral">WordPress</span>
+            <span class="stack-chip neutral">WooCommerce</span>
+            <span class="stack-chip neutral">PHP</span>
+            <span class="stack-chip neutral">Python</span>
+            <span class="stack-chip neutral">HTML · CSS</span>
+          </div>
+          <span class="sr-only">(se abre en una pestaña nueva)</span>
         </div>
-        <div class="proj-result">Tienda en producción con preventa</div>
-        <div class="proj-stack">
-          <span class="stack-chip neutral">WordPress</span>
-          <span class="stack-chip neutral">WooCommerce</span>
-          <span class="stack-chip neutral">PHP</span>
-          <span class="stack-chip neutral">Python</span>
-          <span class="stack-chip neutral">HTML · CSS</span>
-        </div>
-        <span class="sr-only">(se abre en una pestaña nueva)</span>
+        <img class="proj-shot side" src="assets/img/phoenix-portada.webp" width="360" height="543" loading="lazy" alt="Portada de la tienda Phoenix Squad Cycling Club en el móvil: lema «Ride different», tres ciclistas de espaldas y los botones Explorar tienda, Ver eventos y Comunidad." />
       </a>
 
       <a class="project-card client featured reveal reveal-delay-2" href="https://facilitame.es/" target="_blank" rel="noreferrer">
-        <span class="proj-status status-live">En línea</span>
-        <div class="proj-tag">Rediseño web · Bilbao · 2026 · prácticas</div>
-        <h3 class="proj-name"><span aria-hidden="true">🧩</span> Facilítame</h3>
-        <div class="proj-desc">
-          Rediseño de la web de una empresa de servicios para autónomos, empresas y asesorías.
-          Construí el sistema de diseño en HTML y CSS y lo implementé en WordPress con Elementor
-          y un tema hijo de The7. Mi parte fue el rediseño y su implementación web, no la
-          plataforma de la empresa.
+        <div class="proj-text">
+          <span class="proj-status status-live">En línea</span>
+          <div class="proj-tag">Rediseño web · Bilbao · 2026 · prácticas</div>
+          <h3 class="proj-name"><span aria-hidden="true">🧩</span> Facilítame</h3>
+          <div class="proj-desc">
+            Rediseño de la web de una empresa de servicios para autónomos, empresas y asesorías.
+            Construí el sistema de diseño en HTML y CSS y lo implementé en WordPress con Elementor
+            y un tema hijo de The7. Mi parte fue el rediseño y su implementación web, no la
+            plataforma de la empresa.
+          </div>
+          <div class="proj-result">Sistema de diseño propio en HTML y CSS</div>
+          <div class="proj-stack">
+            <span class="stack-chip neutral">WordPress</span>
+            <span class="stack-chip neutral">Elementor</span>
+            <span class="stack-chip neutral">The7 (tema hijo)</span>
+            <span class="stack-chip neutral">HTML · CSS</span>
+          </div>
+          <span class="sr-only">(se abre en una pestaña nueva)</span>
         </div>
-        <div class="proj-result">Sistema de diseño propio en HTML y CSS</div>
-        <div class="proj-stack">
-          <span class="stack-chip neutral">WordPress</span>
-          <span class="stack-chip neutral">Elementor</span>
-          <span class="stack-chip neutral">The7 (tema hijo)</span>
-          <span class="stack-chip neutral">HTML · CSS</span>
-        </div>
-        <span class="sr-only">(se abre en una pestaña nueva)</span>
+        <img class="proj-shot side" src="assets/img/facilitame-portada.webp" width="720" height="450" loading="lazy" alt="Portada de la web de Facilítame: cabecera negra con el logotipo, el titular «La plataforma digital definitiva que conecta asesorías, empresas y autónomos» y una ilustración de la aplicación." />
       </a>
     </div>
   </div>
@@ -241,7 +265,7 @@
   <div class="projects-block">
     <div class="block-label reveal">Proyectos propios</div>
     <div class="project-grid">
-      <a class="project-card reveal reveal-delay-1" href="https://github.com/borjaiturregui/Organizador-archivos" target="_blank" rel="noreferrer">
+      <a id="organizador" class="project-card reveal reveal-delay-1" href="https://github.com/borjaiturregui/Organizador-archivos" target="_blank" rel="noreferrer">
         <div class="proj-tag">Herramienta propia · Python</div>
         <h3 class="proj-name"><span aria-hidden="true">🗂️</span> Organizador de archivos</h3>
         <div class="proj-desc">
@@ -260,7 +284,25 @@
         <span class="sr-only">(se abre en una pestaña nueva)</span>
       </a>
 
-      <a class="project-card reveal reveal-delay-2" href="https://github.com/borjaiturregui/borjaiturregui.github.io" target="_blank" rel="noreferrer">
+      <a class="project-card reveal reveal-delay-2" href="https://github.com/borjaiturregui/EAN-tools" target="_blank" rel="noreferrer">
+        <div class="proj-tag">Herramienta propia · Python</div>
+        <h3 class="proj-name"><span aria-hidden="true">🏷️</span> EAN-tools</h3>
+        <div class="proj-desc">
+          Generador de códigos EAN-13 de uso interno: calcula el dígito de control, organiza el catálogo
+          en categorías, productos y variantes, crea imágenes PNG a tamaño físico exacto y exporta un CSV
+          para el TPV. Interfaz web local y línea de órdenes, sin cuentas ni base de datos.
+        </div>
+        <div class="proj-result">90 pruebas en verde</div>
+        <img class="proj-shot" src="assets/img/ean-tools-web.webp" width="880" height="528" loading="lazy" alt="Interfaz web local de EAN-tools: categorías con su código de dos dígitos y la lista de productos con sus variantes." />
+        <div class="proj-stack">
+          <span class="stack-chip neutral">Python</span>
+          <span class="stack-chip neutral">FastAPI</span>
+          <span class="stack-chip neutral">pytest</span>
+        </div>
+        <span class="sr-only">(se abre en una pestaña nueva)</span>
+      </a>
+
+      <a class="project-card reveal reveal-delay-3" href="https://github.com/borjaiturregui/borjaiturregui.github.io" target="_blank" rel="noreferrer">
         <h3 class="proj-name"><span aria-hidden="true">🌐</span> Este portafolio</h3>
         <div class="proj-desc">
           Sitio estático con política de seguridad de contenidos estricta y tipografías locales. Código abierto.
