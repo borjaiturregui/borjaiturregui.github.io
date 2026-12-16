@@ -16,6 +16,7 @@ herramientas de compilación ni dependencias. Secciones de la página principal:
 ```
 .
 ├── index.html              # Página principal (portada, yo, habilidades, proyectos, contacto)
+├── 404.html                # Página de error de GitHub Pages
 ├── aviso-legal.html        # Aviso legal (LSSI-CE)
 ├── privacidad.html         # Política de privacidad (RGPD)
 ├── favicon.svg
@@ -24,6 +25,7 @@ herramientas de compilación ni dependencias. Secciones de la página principal:
 ├── sitemap.xml
 └── assets/
     ├── fonts/              # Rajdhani y JetBrains Mono (woff2, servidas localmente)
+    ├── img/                # Capturas de proyectos (webp)
     ├── icons/              # Iconos SVG de habilidades (skill-icons, MIT; licencia incluida)
     ├── css/
     │   ├── fonts.css       # @font-face de las tipografías locales

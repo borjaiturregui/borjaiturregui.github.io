@@ -4,6 +4,8 @@
 <meta charset="UTF-8" />
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#000000" />
+<meta name="color-scheme" content="dark" />
 <title>Borja Iturregui — Web y sistemas</title>
 <meta name="description" content="Desarrollo web y sistemas: sitios en WordPress y WooCommerce, herramientas en Python y automatización. Portafolio de Borja Iturregui, Bizkaia." />
 <meta name="author" content="Borja Iturregui" />
@@ -22,7 +24,7 @@
 <meta property="og:image:alt" content="Borja Iturregui — Web y sistemas" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Borja Iturregui — Web y sistemas" />
-<meta name="twitter:description" content="Desarrollo web y sistemas." />
+<meta name="twitter:description" content="Desarrollo web y sistemas: sitios en WordPress y WooCommerce, herramientas en Python y automatización." />
 <meta name="twitter:image" content="https://borjaiturregui.github.io/og-image.png" />
 <script type="application/ld+json">
 {
@@ -31,7 +33,8 @@
   "name": "Borja Iturregui",
   "url": "https://borjaiturregui.github.io",
   "description": "Desarrollo web y sistemas: sitios en WordPress y WooCommerce, herramientas en Python y automatización. Portafolio de Borja Iturregui, Bizkaia.",
-  "knowsAbout": ["HTML", "CSS", "JavaScript", "PHP", "WordPress", "WooCommerce", "Python", "Bash", "SQL", "Git"],
+  "knowsAbout": ["HTML", "CSS", "JavaScript", "PHP", "WordPress", "WooCommerce", "Elementor", "Python", "FastAPI", "Bash", "SQL", "Git", "Docker", "Nginx", "Kotlin", "Android"],
+  "image": "https://borjaiturregui.github.io/og-image.png",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Getxo",
@@ -53,12 +56,13 @@
 <link rel="stylesheet" href="assets/css/footer.css" />
 </head>
 <body>
+<a class="skip-link" href="#yo">Saltar al contenido</a>
 <div class="grid-bg"></div>
 
 <!-- NAV -->
-<nav>
+<nav aria-label="Principal">
   <div class="nav-inner">
-    <a class="nav-logo" href="#">
+    <a class="nav-logo" href="#" aria-label="Borja Iturregui, inicio">
       <span class="prompt">&gt;&nbsp;</span><span class="name">borja</span><span class="cursor"></span>
     </a>
     <ul class="nav-links">
@@ -67,7 +71,7 @@
       <li><a href="#proyectos">Proyectos</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
-    <button class="nav-burger" id="burger" aria-label="Menú" aria-expanded="false">
+    <button class="nav-burger" id="burger" aria-label="Menú" aria-controls="drawer" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -126,7 +130,7 @@
 
     <!-- Web -->
     <div class="area-card reveal reveal-delay-1">
-      <div class="area-name">Web</div>
+      <h3 class="area-name">Web</h3>
       <ul class="area-tags skill-tags">
         <li class="area-tag skill"><img src="assets/icons/HTML.svg" alt="" width="20" height="20">HTML</li>
         <li class="area-tag skill"><img src="assets/icons/CSS.svg" alt="" width="20" height="20">CSS</li>
@@ -141,7 +145,7 @@
 
     <!-- Sistemas y automatización -->
     <div class="area-card reveal reveal-delay-2">
-      <div class="area-name">Sistemas y automatización</div>
+      <h3 class="area-name">Sistemas y automatización</h3>
       <ul class="area-tags skill-tags">
         <li class="area-tag skill"><img src="assets/icons/Python-Dark.svg" alt="" width="20" height="20">Python</li>
         <li class="area-tag skill"><img src="assets/icons/Bash-Dark.svg" alt="" width="20" height="20">Bash</li>
@@ -159,7 +163,7 @@
 
     <!-- Android y programación -->
     <div class="area-card reveal reveal-delay-3">
-      <div class="area-name">Android y programación</div>
+      <h3 class="area-name">Android y programación</h3>
       <ul class="area-tags skill-tags">
         <li class="area-tag skill"><img src="assets/icons/Kotlin-Dark.svg" alt="" width="20" height="20">Kotlin</li>
         <li class="area-tag skill"><img src="assets/icons/AndroidStudio-Dark.svg" alt="" width="20" height="20">Android Studio</li>
@@ -170,7 +174,7 @@
 
     <!-- Fundamentos de redes -->
     <div class="area-card reveal reveal-delay-4">
-      <div class="area-name">Fundamentos de redes</div>
+      <h3 class="area-name">Fundamentos de redes</h3>
       <ul class="area-tags skill-tags">
         <li class="area-tag skill">Wireshark</li>
         <li class="area-tag skill">Nmap</li>
@@ -194,7 +198,7 @@
       <a class="project-card client featured reveal reveal-delay-1" href="https://phoenixsquadcyclingclub.com/" target="_blank" rel="noreferrer">
         <span class="proj-status status-live">En línea</span>
         <div class="proj-tag">Tienda en línea · Bilbao · 2026 · prácticas</div>
-        <div class="proj-name">🚴 Phoenix Squad Cycling Club</div>
+        <h3 class="proj-name"><span aria-hidden="true">🚴</span> Phoenix Squad Cycling Club</h3>
         <div class="proj-desc">
           Fui el técnico informático de las prácticas y me encargué de toda la parte técnica:
           despliegue de la tienda en WordPress y WooCommerce, pasarela de pago, cupones y formulario
@@ -209,12 +213,13 @@
           <span class="stack-chip neutral">Python</span>
           <span class="stack-chip neutral">HTML · CSS</span>
         </div>
+        <span class="sr-only">(se abre en una pestaña nueva)</span>
       </a>
 
       <a class="project-card client featured reveal reveal-delay-2" href="https://facilitame.es/" target="_blank" rel="noreferrer">
         <span class="proj-status status-live">En línea</span>
         <div class="proj-tag">Rediseño web · Bilbao · 2026 · prácticas</div>
-        <div class="proj-name">🧩 Facilítame</div>
+        <h3 class="proj-name"><span aria-hidden="true">🧩</span> Facilítame</h3>
         <div class="proj-desc">
           Rediseño de la web de una empresa de servicios para autónomos, empresas y asesorías.
           Construí el sistema de diseño en HTML y CSS y lo implementé en WordPress con Elementor
@@ -228,6 +233,7 @@
           <span class="stack-chip neutral">The7 (tema hijo)</span>
           <span class="stack-chip neutral">HTML · CSS</span>
         </div>
+        <span class="sr-only">(se abre en una pestaña nueva)</span>
       </a>
     </div>
   </div>
@@ -237,23 +243,25 @@
     <div class="project-grid">
       <a class="project-card reveal reveal-delay-1" href="https://github.com/borjaiturregui/Organizador-archivos" target="_blank" rel="noreferrer">
         <div class="proj-tag">Herramienta propia · Python</div>
-        <div class="proj-name">🗂️ Organizador de archivos</div>
+        <h3 class="proj-name"><span aria-hidden="true">🗂️</span> Organizador de archivos</h3>
         <div class="proj-desc">
           Herramienta que analiza carpetas (duplicados, basura, archivos grandes) y las organiza
           moviendo a una cuarentena reversible: nunca borra nada. Tiene línea de órdenes e interfaz
           web local, comprueba el contenido con SHA-256 antes de mover y guarda un registro para restaurar.
         </div>
         <div class="proj-result">99 pruebas · CI en Windows</div>
+        <img class="proj-shot" src="assets/img/organizador-web.webp" width="880" height="512" loading="lazy" alt="Interfaz web local del organizador: resumen del análisis de una carpeta de demostración con grupos de duplicados y el botón «Mover a cuarentena»." />
         <div class="proj-stack">
           <span class="stack-chip neutral">Python</span>
           <span class="stack-chip neutral">FastAPI</span>
           <span class="stack-chip neutral">pytest</span>
           <span class="stack-chip neutral">GitHub Actions</span>
         </div>
+        <span class="sr-only">(se abre en una pestaña nueva)</span>
       </a>
 
       <a class="project-card reveal reveal-delay-2" href="https://github.com/borjaiturregui/borjaiturregui.github.io" target="_blank" rel="noreferrer">
-        <div class="proj-name">🌐 Este portafolio</div>
+        <h3 class="proj-name"><span aria-hidden="true">🌐</span> Este portafolio</h3>
         <div class="proj-desc">
           Sitio estático con política de seguridad de contenidos estricta y tipografías locales. Código abierto.
         </div>
@@ -263,6 +271,7 @@
           <span class="stack-chip neutral">CSS</span>
           <span class="stack-chip neutral">JavaScript</span>
         </div>
+        <span class="sr-only">(se abre en una pestaña nueva)</span>
       </a>
     </div>
   </div>

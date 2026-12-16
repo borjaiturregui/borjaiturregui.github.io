@@ -116,3 +116,9 @@ section { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; padd
 .contact-notas li::before { content: '→'; position: absolute; left: 0; color: var(--red-hi); }
 .contact-privacidad { font-size: 12px; color: var(--dim); line-height: 1.6; margin-top: 8px; }
 .contact-privacidad a { color: var(--red-text); text-underline-offset: 3px; }
+
+/* Captura de la interfaz del proyecto */
+.proj-shot {
+  display: block; width: 100%; height: auto; margin-bottom: 14px;
+  border: 1px solid var(--border); border-radius: 3px;
+}

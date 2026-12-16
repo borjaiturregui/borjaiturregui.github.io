@@ -80,3 +80,32 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--red-text); outl
   }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* ── ACCESIBILIDAD ── */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.skip-link {
+  position: fixed; top: 8px; left: 8px; z-index: 300;
+  padding: 10px 16px; background: var(--red); color: var(--white);
+  font-family: var(--mono); font-size: 12px; letter-spacing: 1px; text-decoration: none;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; }
+section[id] { scroll-margin-top: 56px; }
+
+/* ── IMPRESIÓN ── */
+@media print {
+  body { background: #fff; color: #000; }
+  body::after, .grid-bg, nav, .skip-link, .hero-cta { display: none; }
+  .js .reveal { opacity: 1; transform: none; }
+  .hero { padding: 24px 0; }
+  .hero h1 .line-red, .section-num, .proj-tag { color: #7B1A2E; }
+  .hero-desc, .yo-texto p, .proj-desc, .contact-intro, .contact-label, .area-tag { color: #222; }
+  .area-name, .proj-name, .section-title, .contact-email { color: #000; }
+  .area-card, .project-card, .contact-card { background: #fff; border-color: #bbb; break-inside: avoid; }
+  .proj-result { color: #1a6b2a; }
+  .proj-shot { display: none; }
+  a[href^="http"]:not(.contact-email)::after { content: none; }
+}
