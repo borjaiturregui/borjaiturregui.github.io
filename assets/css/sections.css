@@ -116,3 +116,36 @@ section { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; padd
 .contact-notas li::before { content: '→'; position: absolute; left: 0; color: var(--red-hi); }
 .contact-privacidad { font-size: 12px; color: var(--dim); line-height: 1.6; margin-top: 8px; }
 .contact-privacidad a { color: var(--red-text); text-underline-offset: 3px; }
+
+/* Captura de la interfaz del proyecto */
+.proj-shot {
+  display: block; width: 100%; height: auto; margin-bottom: 14px;
+  border: 1px solid var(--border); border-radius: 3px;
+}
+
+/* Tarjetas destacadas: texto a la izquierda y captura a la derecha */
+.project-card.featured { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 22px; align-items: center; }
+.project-card.featured .proj-shot.side { margin: 0; height: 230px; object-fit: cover; object-position: center 30%; }
+@media (max-width: 720px) {
+  .project-card.featured { grid-template-columns: 1fr; }
+  .project-card.featured .proj-shot.side { height: 200px; }
+}
+
+/* Portada: texto y bloque tipo terminal */
+.hero-wrap .hero { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 48px; align-items: center; }
+.hero-main { max-width: 640px; display: flex; flex-direction: column; }
+@media (max-width: 860px) { .hero-wrap .hero { grid-template-columns: 1fr; gap: 32px; } }
+.term { background: #0b0b0b; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; max-width: 420px; width: 100%; }
+.term-bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid var(--border); background: #111; }
+.term-bar span { width: 9px; height: 9px; border-radius: 50%; background: #2a2a2a; }
+.term-bar b { margin-left: 8px; font: 400 11px var(--mono); color: var(--dim); }
+.term-body { margin: 0; padding: 16px 16px 18px; font: 400 12px/1.85 var(--mono); color: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere; }
+.term-body a { color: var(--green); text-underline-offset: 3px; }
+.t-p { color: var(--red-hi); }
+.t-k { color: var(--dim); }
+.t-cur { display: inline-block; width: 7px; height: 13px; background: var(--red-hi); vertical-align: middle; animation: blink 1s step-end infinite; }
+
+.yo-texto p + p { margin-top: 14px; }
+.yo-texto a { color: var(--red-text); text-underline-offset: 3px; }
+.project-card.featured .proj-shot.side[src*="phoenix"] { object-position: center 10%; }
+@media (max-width: 420px) { .term-body { font-size: 11px; } }
