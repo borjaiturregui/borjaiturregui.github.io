@@ -87,6 +87,11 @@ section { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; padd
 }
 .proj-result::before { content: "▸"; flex-shrink: 0; margin-top: 1px; }
 .proj-stack { display: flex; flex-wrap: wrap; gap: 6px; }
+.proj-detalle { margin-bottom: 14px; }
+.proj-detalle summary { font-family: var(--mono); font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--red-text); cursor: pointer; }
+.proj-apps { font-size: 14px; color: var(--muted); line-height: 1.7; margin: 10px 0 0; padding-left: 18px; }
+.proj-apps li { margin-bottom: 6px; }
+.proj-apps strong { color: var(--white); }
 .stack-chip { font-family: var(--mono); font-size: 12px; padding: 3px 8px; background: var(--red-dim); border: 1px solid rgba(178,41,72,0.3); border-radius: 2px; color: var(--red-text); letter-spacing: 0.5px; }
 .stack-chip.neutral { background: rgba(255,255,255,0.04); border-color: var(--border); color: var(--muted); }
 
